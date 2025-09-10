@@ -1,0 +1,16 @@
+{
+    "title": "Employee Attrition Prediction",
+    "summary": "Supervised ML model to identify at-risk employees with 85% accuracy.",
+    "tags": ["Python", "scikit-learn", "Pandas", "Logistic Regression", "Random Forest"],
+    "links": {
+      "github": "",
+      "demo": ""
+    },
+    "highlights": [
+      "Feature engineering + model comparison (LR vs RF)",
+      "Delivered interpretable insights for HR retention",
+      "Achieved ~85% accuracy on held-out set"
+    ],
+    "image": "/file.svg"
+  }
+  

@@ -1,0 +1,16 @@
+{
+    "title": "Faulty Product Detection System",
+    "summary": "AI-powered web app for automated defect classification; reduced manual inspections by 60%.",
+    "tags": ["LangChain", "OpenAI", "OpenCV", "AWS S3", "FastAPI", "React"],
+    "links": {
+      "github": "",
+      "demo": ""
+    },
+    "highlights": [
+      "Automated visual QC pipeline using OpenCV + GPT tooling",
+      "Real-time claim processing service with React + FastAPI + Node",
+      "Cut manual inspection workload by ~60%"
+    ],
+    "image": "/window.svg"
+  }
+  

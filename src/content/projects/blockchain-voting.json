@@ -1,0 +1,16 @@
+{
+    "title": "Blockchain-Secured Voting System",
+    "summary": "Transparent, auditable voting with biometric auth and Hyperledger Fabric.",
+    "tags": ["Hyperledger Fabric", "Blockchain", "Python", "Flask"],
+    "links": {
+      "github": "",
+      "demo": ""
+    },
+    "highlights": [
+      "Biometric authentication to ensure voter integrity",
+      "End-to-end auditability with on-chain records",
+      "Designed for 100% voter integrity"
+    ],
+    "image": "/globe.svg"
+  }
+  
